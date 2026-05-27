@@ -1,0 +1,13 @@
+{
+  "name": "pdf-idea-lab",
+  "version": "2.0.0",
+  "description": "Web app pour trouver des idées de guides PDF avec signaux live et scoring.",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "check": "node --check server.js && node --check app.js"
+  },
+  "keywords": ["pdf", "ideas", "digital-products", "trends", "saas"],
+  "author": "Arena.ai Agent Mode",
+  "license": "MIT"
+}
